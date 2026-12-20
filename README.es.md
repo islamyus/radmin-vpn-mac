@@ -36,7 +36,7 @@ CrossOver, Rosetta, servicios de Windows ni bibliotecas DLL propietarias.
 4. Espera a que el participante se conecte. Su dirección `26.x.x.x` podrá usarse luego
    en juegos y otras aplicaciones IPv4.
 
-La interfaz está disponible en inglés, español y ruso, siguiendo el idioma del sistema
+La interfaz está disponible en inglés, español, portugués de Brasil y ruso, siguiendo el idioma del sistema
 de macOS o el elegido en **Configuración → Conexión** (las traducciones están en
 `Localization/<lang>.lproj/Localizable.strings`). Al volver a unirte no necesitas la
 contraseña de la red una vez que la membresía ha quedado guardada en el servidor. La

@@ -35,7 +35,7 @@ CrossOver, Rosetta, Windows services, or proprietary DLLs are required.
 4. Wait for the peer to connect. Its `26.x.x.x` address can then be used by games
    and other IPv4 applications.
 
-The interface is available in English, Spanish, and Russian, following the macOS
+The interface is available in English, Spanish, Brazilian Portuguese, and Russian, following the macOS
 system language or chosen in **Settings → Connection** (translations live in
 `Localization/<lang>.lproj/Localizable.strings`). Repeated joins do not require
 the network password once server membership has been saved. Administrator

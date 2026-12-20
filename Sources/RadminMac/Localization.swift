@@ -2,7 +2,7 @@
 import Foundation
 
 enum AppLanguage: String, CaseIterable, Identifiable {
-    case system, en, es, ru
+    case system, en, es, ptBR = "pt-BR", ru
 
     var id: String { rawValue }
 
@@ -11,6 +11,7 @@ enum AppLanguage: String, CaseIterable, Identifiable {
         case .system: return L("language.system")
         case .en: return "English"
         case .es: return "Español"
+        case .ptBR: return "Português (Brasil)"
         case .ru: return "Русский"
         }
     }

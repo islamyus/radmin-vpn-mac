@@ -27,13 +27,13 @@ struct RadminPreferences: View {
                     LabeledContent(L("prefs.connection.device"), value: model.deviceName)
                     Toggle(L("prefs.connection.force_relay"), isOn: $model.forceRelay).disabled(model.active)
                     Text(model.active ? L("prefs.connection.relay_locked_hint") : L("prefs.connection.relay_hint"))
-                        .font(.system(size: 11)).foregroundStyle(.secondary)
+                        .font(.system(size: 11)).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
                     Divider()
                     Text(model.bridgeServiceInstalled ? L("prefs.connection.bridge_installed") : L("prefs.connection.bridge_not_installed")).font(.system(size: 12, weight: .medium))
                     Button(model.bridgeServiceInstalled ? L("prefs.connection.bridge_update") : L("prefs.connection.bridge_install")) { model.installBridgeService() }
                         .disabled(model.active || model.bridgeInstallPending)
                     Text(model.bridgeInstallMessage.isEmpty ? L("prefs.connection.bridge_hint") : model.bridgeInstallMessage)
-                        .font(.system(size: 11)).foregroundStyle(.secondary).textSelection(.enabled)
+                        .font(.system(size: 11)).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true).textSelection(.enabled)
                     Divider()
                     Picker(L("prefs.connection.language"), selection: $appLanguage) {
                         ForEach(AppLanguage.allCases) { language in
@@ -41,7 +41,7 @@ struct RadminPreferences: View {
                         }
                     }
                     Text(L("prefs.connection.unsupported_note"))
-                        .font(.system(size: 11)).foregroundStyle(.secondary)
+                        .font(.system(size: 11)).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
                 default:
                     Text(L("about.title")).font(.headline)
                     Text(L("prefs.about.version"))
@@ -49,11 +49,11 @@ struct RadminPreferences: View {
                         .font(.system(size: 12)).foregroundStyle(.secondary)
                     Link(L("prefs.about.openrad_link"), destination: URL(string: "https://github.com/gringoestrangeiro/openrad")!)
                     Text(L("prefs.about.licenses"))
-                        .font(.system(size: 11)).foregroundStyle(.secondary)
+                        .font(.system(size: 11)).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
                 }
                 Spacer(minLength: 0)
             }.padding(24).frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
-        }.id(appLanguage).frame(width: 510, height: 420).navigationTitle(L("prefs.title"))
+        }.id(appLanguage).frame(width: 510, height: 480).navigationTitle(L("prefs.title"))
             .preferredColorScheme(RadminAppearance(rawValue: appearance)?.scheme).tint(RadminColors.teal)
     }
     private func item(_ title: String, image: String, index: Int) -> some View {
